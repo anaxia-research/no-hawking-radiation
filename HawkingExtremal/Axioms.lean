@@ -2,6 +2,7 @@ import HawkingExtremal.Thermo
 import HawkingExtremal.Tradeoff
 import HawkingExtremal.Shadow
 import HawkingExtremal.Spectrum
+import HawkingExtremal.Consequences
 
 /-! Axiom audit: every main theorem depends only on `propext`, `Classical.choice`, `Quot.sound`. -/
 
@@ -43,3 +44,32 @@ import HawkingExtremal.Spectrum
 #print axioms HawkingExtremal.thermal_flux_eq
 #print axioms HawkingExtremal.no_net_evaporation
 #print axioms HawkingExtremal.isolated_forces_zero_kappa
+#print axioms HawkingExtremal.clutch_bound
+#print axioms HawkingExtremal.clutch_budget_arm
+#print axioms HawkingExtremal.clutch_budget_sum
+#print axioms HawkingExtremal.clutch_trap_iff
+#print axioms HawkingExtremal.clutch_ratio
+#print axioms HawkingExtremal.entropy_production
+#print axioms HawkingExtremal.entropy_production_nonneg
+#print axioms HawkingExtremal.entropy_rate_nonneg
+#print axioms HawkingExtremal.radiated_entropy_twice
+#print axioms HawkingExtremal.schwarzschild_mass_loss
+#print axioms HawkingExtremal.lifetime_law
+#print axioms HawkingExtremal.page_time
+#print axioms HawkingExtremal.static_temp_deriv
+#print axioms HawkingExtremal.heat_static
+#print axioms HawkingExtremal.heat_schwarzschild
+#print axioms HawkingExtremal.heat_static_neg
+#print axioms HawkingExtremal.heat_static_pos
+#print axioms HawkingExtremal.heat_two_forms
+#print axioms HawkingExtremal.heatD_extremal
+#print axioms HawkingExtremal.heat_ratio_extremal
+#print axioms HawkingExtremal.davies_static
+#print axioms HawkingExtremal.attractor_rate_bounds
+#print axioms HawkingExtremal.attractor_upper
+#print axioms HawkingExtremal.kappa_static
+#print axioms HawkingExtremal.superradiant_drift
+#print axioms HawkingExtremal.string_temperature
+#print axioms HawkingExtremal.string_temperature_zero_iff
+#print axioms HawkingExtremal.strominger_vafa
+#print axioms HawkingExtremal.occupation_right_vanishes
