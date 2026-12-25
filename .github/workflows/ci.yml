@@ -1,0 +1,21 @@
+name: Lean build
+on:
+  push:
+  pull_request:
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install elan
+        run: |
+          curl -sSfL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> $GITHUB_PATH
+      - name: Fetch Mathlib cache
+        run: lake exe cache get
+      - name: Build
+        run: lake build
+      - name: Axiom audit
+        run: |
+          lake env lean HawkingExtremal/Axioms.lean | tee axioms.txt
+          ! grep -E "sorryAx|depends on axioms: \[[^]]*[a-zA-Z_]+\.[a-zA-Z_]*\]" axioms.txt | grep -v "propext, Classical.choice, Quot.sound"
